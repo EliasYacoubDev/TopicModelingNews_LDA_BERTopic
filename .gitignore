@@ -1,0 +1,33 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.pickle
+
+# Virtual environments
+.env
+.venv/
+venv/
+ENV/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# VSCode
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Data & Outputs (optional, keep only small CSVs/JSONs)
+data/*.json
+!data/News_Category_Dataset_clean.json
+outputs/*.csv
+outputs/*.html
+
+# Logs
+*.log
+logs/
